@@ -1,15 +1,7 @@
-De site is nu responsive: 
+De site is nu responsive for mobile: 
 
-- Ipad air
-![image](https://github.com/Metehan2003/all-human-accessible-website/assets/144008559/4c3596f4-5749-4764-932b-4e65ea9867a4)
-- Iphone XR
-![image](https://github.com/Metehan2003/all-human-accessible-website/assets/144008559/cea99c86-114b-48b0-a81b-94127032b5bd)
+![image](https://github.com/Metehan2003/look-and-feel-corporate-identity/assets/144008559/3d503094-82c2-47fb-9e48-c984ad0ac433)
 
+- CSS:
 
-- HTML: 
-
-https://github.com/Metehan2003/all-human-accessible-website/blob/179063a30d53c6943f64bfaa35d74f2964d029b7/index.html#L6
-
-- CSS: 
-
-https://github.com/Metehan2003/all-human-accessible-website/blob/179063a30d53c6943f64bfaa35d74f2964d029b7/styles/style.css#L80-L115
+https://github.com/Metehan2003/look-and-feel-corporate-identity/blob/be595622864ee52aa60a2d56de1a8af35063efcf/styles/style.css#L82-L89
